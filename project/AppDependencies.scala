@@ -4,8 +4,8 @@ import play.sbt.PlayImport.ws
 
 object AppDependencies {
 
-  private val bootstrapVer: String  = "10.8.0"
-  private val mongoVer: String      = "2.14.0"
+  private val bootstrapVer: String  = "10.10.0"
+  private val mongoVer: String      = "2.15.0"
   private val playVer: String       = "play-30"
   private val domainVer: String     = "13.0.0"
 
